@@ -8,6 +8,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
 - Hans-J. Happel
+- Felix Auringer, felix.auringer@giz.berlin
 - ... (you!)
 
 Please submit [Hackathon topic ideas](https://github.com/modern-email/FOSDEM-27/wiki/Hackathon-Topic-Ideas)!
@@ -21,4 +22,5 @@ Location: TBD - reservation starts 19:30h
 - Mechiel Lukkien, mechiel@ueber.net
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
 - Hans-J. Happel
+- Felix Auringer, felix.auringer@giz.berlin
 - ... (you!)
