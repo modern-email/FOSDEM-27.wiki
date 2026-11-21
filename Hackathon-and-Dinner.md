@@ -9,6 +9,9 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
 - Hans-J. Happel
 - Felix Auringer, felix.auringer@giz.berlin
+- Carsten Rosenberg
+- Manu Zurmühl
+- Christian Rößner
 - ... (you!)
 
 Please submit [Hackathon topic ideas](https://github.com/modern-email/FOSDEM-27/wiki/Hackathon-Topic-Ideas)!
@@ -23,4 +26,7 @@ Location: TBD - reservation starts 19:30h
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
 - Hans-J. Happel
 - Felix Auringer, felix.auringer@giz.berlin
+- Carsten Rosenberg
+- Manu Zurmühl
+- Christian Rößner
 - ... (you!)
