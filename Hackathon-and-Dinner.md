@@ -26,6 +26,7 @@ Location: TBD - reservation starts 19:30h
 - Mechiel Lukkien, mechiel@ueber.net
 - Arnt Gulbrandsen, arnt@gulbrandsen.priv.no
 - Hans-J. Happel
+- Ben Bucksch
 - Felix Auringer, felix.auringer@giz.berlin
 - Carsten Rosenberg
 - Manu Zurmühl
