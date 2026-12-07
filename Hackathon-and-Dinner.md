@@ -13,6 +13,7 @@ NOTE: Due to office access policies, your full name is required, and entries can
 - Carsten Rosenberg
 - Manu Zurmühl
 - Christian Rößner
+- Mechiel Lukkien
 - ... (you!)
 
 Please submit [Hackathon topic ideas](https://github.com/modern-email/FOSDEM-27/wiki/Hackathon-Topic-Ideas)!
