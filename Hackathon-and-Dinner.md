@@ -31,5 +31,6 @@ Location: TBD - reservation starts 19:30h
 - Carsten Rosenberg
 - Manu Zurmühl
 - Roland Henry
+- Vsevolod Stakhov
 - Christian Rößner
 - ... (you!)
