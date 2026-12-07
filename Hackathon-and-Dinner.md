@@ -30,5 +30,6 @@ Location: TBD - reservation starts 19:30h
 - Felix Auringer, felix.auringer@giz.berlin
 - Carsten Rosenberg
 - Manu Zurmühl
+- Roland Henry
 - Christian Rößner
 - ... (you!)
